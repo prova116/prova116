@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/cover.svg" width="100%" alt="Sumaiya Aftab, Full-Stack Developer. React, Node.js, Laravel, Flutter; Hyperledger Fabric, Solidity; Python, PyTorch, RAG; IEEE ICCIT 2026" />
+  <img src="./assets/cover-3d.svg" width="100%" alt="Sumaiya Aftab, Full-Stack Developer. React, Node.js, Laravel, Flutter; Hyperledger Fabric, Solidity; Python, PyTorch, RAG; IEEE ICCIT 2026" />
 </p>
 
 <p align="center">
