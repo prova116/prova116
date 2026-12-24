@@ -11,32 +11,45 @@
   <a href="https://www.hackerrank.com/sumaiya_aftab"><img src="https://img.shields.io/badge/HackerRank-22304A?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
 </p>
 
+<p align="center">
+  <b>Open to junior roles and internships</b><br/>Full-stack · Backend · Blockchain · Research<br/>Dhaka or remote
+</p>
+
 ## About me
 
-I build web and mobile apps, from the database to the screen, and I do research on blockchain, media provenance and applied AI. I've just finished my B.Sc. in Computer Science and Engineering at Ahsanullah University of Science and Technology (AUST); final results are pending.
+I build web and mobile apps, from the database to the screen, and I do research on blockchain, media provenance and applied AI.
 
-**I'm looking for a junior software developer role or internship, in Dhaka or remote.**
+## Currently
+
+- Finished my thesis project, **TrustStream**, which checks whether a news video has been changed
+- First-author paper on image authenticity **under review** at *Engineering Reports* (Wiley)
+- Preparing the **CLDT-Net** journal manuscript on detecting attacks on industrial systems
+- Ask me about RAG, Hyperledger Fabric or C2PA media provenance
+
+## Education
+
+**B.Sc. in Computer Science and Engineering**, Ahsanullah University of Science and Technology (AUST), Dhaka<br/>Nov 2022 – Dec 2026 · Final results pending
 
 ## Research
 
 | Paper | Venue |
 |:--|:--|
-| **Provenance-Oriented Bengali RAG with Cross-Lingual Multi-View Retrieval and Citation Support Analysis**<br/>![Accepted, oral](https://img.shields.io/badge/Accepted-Oral-2E7D5B?style=flat-square)<br/><sub>Answers Bengali questions and checks whether the cited passage supports the answer. Recall@20 rose from 0.20 to 0.62 on 113 Bengali TyDi QA questions.</sub> | IEEE ICCIT 2026 |
-| **TrustStream: Decentralized Trust and Provenance for C2PA-Compliant Digital News Streaming**<br/>![Accepted, poster](https://img.shields.io/badge/Accepted-Poster-2E7D5B?style=flat-square)<br/><sub>Checks news video segment by segment, so a changed segment can be found.</sub> | IEEE ICCIT 2026 |
-| **CCRM: A Staleness-Bounded Gossip Protocol for Scalable Cross-Chain Verifiable Credential Revocation**<br/>![Conditionally accepted, oral](https://img.shields.io/badge/Conditionally_accepted-Oral-B7791F?style=flat-square)<br/><sub>Spreads credential revocations across blockchains. 74.9% fewer messages than pairwise bridging at 50 chains, in simulation.</sub> | IEEE ICCIT 2026 |
-| **Causal Provenance Chain (CPC): A Blockchain-Based Evidence Chain for Real-World Image Authenticity**<br/>![Under review](https://img.shields.io/badge/Journal-Under_review-3B6EA5?style=flat-square)<br/><sub>First author. Ties a photo to sensor evidence from the moment it was taken.</sub> | Engineering Reports, Wiley |
-| **A Pre-Registered Ablation Study of Graph-Based Cross-Layer Detection of Cascaded IT/OT Attacks (CLDT-Net)**<br/>![In preparation](https://img.shields.io/badge/Journal-In_preparation-64748B?style=flat-square)<br/><sub>Detects attacks that move from office IT into industrial control systems. F1 0.877 against 0.588 for a graph-free baseline with the same inputs, over 5 seeds. <a href="https://doi.org/10.5281/zenodo.24789092">Code and data on Zenodo</a></sub> | Journal manuscript |
+| **Provenance-Oriented Bengali RAG with Cross-Lingual Multi-View Retrieval and Citation Support Analysis**<br/>![Accepted, oral](https://img.shields.io/badge/Accepted-Oral-2E7D5B?style=flat-square)<br/>Answers Bengali questions and checks whether the cited passage supports the answer. Recall@20 rose from 0.20 to 0.62 on 113 Bengali TyDi QA questions. | IEEE ICCIT 2026 |
+| **TrustStream: Decentralized Trust and Provenance for C2PA-Compliant Digital News Streaming**<br/>![Accepted, poster](https://img.shields.io/badge/Accepted-Poster-2E7D5B?style=flat-square)<br/>Checks news video segment by segment, so a changed segment can be found. | IEEE ICCIT 2026 |
+| **CCRM: A Staleness-Bounded Gossip Protocol for Scalable Cross-Chain Verifiable Credential Revocation**<br/>![Conditionally accepted, oral](https://img.shields.io/badge/Conditionally_accepted-Oral-B7791F?style=flat-square)<br/>Spreads credential revocations across blockchains. 74.9% fewer messages than pairwise bridging at 50 chains, in simulation. | IEEE ICCIT 2026 |
+| **Causal Provenance Chain (CPC): A Blockchain-Based Evidence Chain for Real-World Image Authenticity**<br/>![Under review](https://img.shields.io/badge/Journal-Under_review-3B6EA5?style=flat-square)<br/>First author. Ties a photo to sensor evidence from the moment it was taken. | Engineering Reports, Wiley |
+| **A Pre-Registered Ablation Study of Graph-Based Cross-Layer Detection of Cascaded IT/OT Attacks (CLDT-Net)**<br/>![In preparation](https://img.shields.io/badge/Journal-In_preparation-64748B?style=flat-square)<br/>Pre-registered: the expected outcomes were fixed before the benchmark data was generated. Detects attacks that move from office IT into industrial control systems. F1 0.877 against 0.588 for a graph-free baseline with the same inputs, over 5 seeds. <a href="https://doi.org/10.5281/zenodo.24789092">Code and data on Zenodo</a> | Journal manuscript |
 
 ## Projects
 
-| Project | What it is | Built with |
-|:--|:--|:--|
-| **TrustStream**<br/>[Code](https://github.com/prova116/truststream) · [Live](https://truststream-xi.vercel.app) | My thesis project (team of three): checks whether a news video has been changed. | Node.js, React, Hyperledger Fabric, C2PA, IPFS |
-| **CampusCareerLink**<br/>[Code](https://github.com/nabihatahsin101/CampusCareerLink) | University job portal (team project). I built the profile and research APIs and several of the pages. | Laravel, React, MySQL |
-| **CrystalCarCare**<br/>[Code](https://github.com/nabihatahsin101/CrystalCarCare) | Car-care booking site (team project). I added the chatbot and worked on the booking and service pages. | C#, ASP.NET MVC, SQL Server |
-| **CookIN**<br/>[Code](https://github.com/prova116/CookIN) · [Live](https://prova116.github.io/CookIN/) | App for ordering home-cooked food. I connected the full app flow and added the cart and login logic. | Flutter, Dart |
-| **My DApp**<br/>[Code](https://github.com/prova116/my-dapp) · [Live](https://cypro23.netlify.app) | Sends Ethereum transfers through a smart contract and shows the latest transactions. | React, Vite, ethers.js, Tailwind CSS |
-| **Indoor Plant Corner**<br/>[Code](https://github.com/prova116/CSE4204-Project22-IndoorPlantCorner) | 3D plant scene with swaying leaves and a day and night sky. | Three.js, GLSL |
+| Project | What it is |
+|:--|:--|
+| **TrustStream**<br/>[Code](https://github.com/prova116/truststream) · [Live](https://truststream-xi.vercel.app) | My thesis project (team of three): checks whether a news video has been changed.<br/><i>Node.js, React, Hyperledger Fabric, C2PA, IPFS</i> |
+| **CampusCareerLink**<br/>[Code](https://github.com/nabihatahsin101/CampusCareerLink) | University job portal (team project). I built the profile and research APIs and several of the pages.<br/><i>Laravel, React, MySQL</i> |
+| **CrystalCarCare**<br/>[Code](https://github.com/nabihatahsin101/CrystalCarCare) | Car-care booking site (team project). I added the chatbot and worked on the booking and service pages.<br/><i>C#, ASP.NET MVC, SQL Server</i> |
+| **CookIN**<br/>[Code](https://github.com/prova116/CookIN) · [Live](https://prova116.github.io/CookIN/) | App for ordering home-cooked food. I connected the full app flow and added the cart and login logic.<br/><i>Flutter, Dart</i> |
+| **My DApp**<br/>[Code](https://github.com/prova116/my-dapp) · [Live](https://cypro23.netlify.app) | Sends Ethereum transfers through a smart contract and shows the latest transactions.<br/><i>React, Vite, ethers.js, Tailwind CSS</i> |
+| **Indoor Plant Corner**<br/>[Code](https://github.com/prova116/CSE4204-Project22-IndoorPlantCorner) | 3D plant scene with swaying leaves and a day and night sky.<br/><i>Three.js, GLSL</i> |
 
 ## Tech stack
 
@@ -45,13 +58,13 @@ I build web and mobile apps, from the database to the screen, and I do research 
 | **Languages** | <img src="https://skillicons.dev/icons?i=js,python,java,cpp,c,cs,php,dart,solidity" height="38" alt="JavaScript, Python, Java, C++, C, C#, PHP, Dart, Solidity" /> |
 | **Web and mobile** | <img src="https://skillicons.dev/icons?i=react,nodejs,express,laravel,dotnet,flutter,tailwind,bootstrap,threejs" height="38" alt="React, Node.js, Express, Laravel, ASP.NET, Flutter, Tailwind CSS, Bootstrap, Three.js" /> |
 | **Data and AI** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,pytorch" height="38" alt="MySQL, MongoDB, PyTorch" /><br/><sub>Also SQL Server, Pandas, NumPy, Hugging Face Transformers, FAISS, RAG</sub> |
-| **Blockchain** | Hyperledger Fabric, Ethereum, ethers.js, web3.js, IPFS, C2PA |
+| **Blockchain** | <img src="https://img.shields.io/badge/Hyperledger_Fabric-22304A?style=for-the-badge&logo=hyperledger&logoColor=white" alt="Hyperledger Fabric" /> <img src="https://img.shields.io/badge/Ethereum-22304A?style=for-the-badge&logo=ethereum&logoColor=white" alt="Ethereum" /> <img src="https://img.shields.io/badge/Web3.js-22304A?style=for-the-badge&logo=web3dotjs&logoColor=white" alt="Web3.js" /> <img src="https://img.shields.io/badge/ethers.js-22304A?style=for-the-badge&logo=ethers&logoColor=white" alt="ethers.js" /> <img src="https://img.shields.io/badge/IPFS-22304A?style=for-the-badge&logo=ipfs&logoColor=white" alt="IPFS" /> <img src="https://img.shields.io/badge/C2PA-22304A?style=for-the-badge" alt="C2PA" /> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,postman,figma,latex,vscode" height="38" alt="Git, GitHub, Postman, Figma, LaTeX, VS Code" /> |
 
 ## Achievements
 
-- **2nd Runner-Up**, UI/UX Design Competition, AUST CSE Carnival 5.0
-- **4th place**, UI/UX segment, AUST CSE Carnival 7.0
+- **2nd Runner-Up**, UI/UX Design Competition, AUST CSE Carnival 5.0 (2025)
+- **4th place**, UI/UX segment, AUST CSE Carnival 7.0 (2026)
 
 ## GitHub activity
 
